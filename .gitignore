@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+node_modules/
+reports/
+*.log
+*.db
+*.sqlite*
+skill_sensitivity_engine.py
+preparation-report.json
